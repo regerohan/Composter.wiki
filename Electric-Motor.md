@@ -1,0 +1,1 @@
+The electric motor is obtained from a wiper motor bracket assembly of a Maruti Suzuki vehicle. If it stops working, it may be replaced by any similar of suitably torqued motor. 

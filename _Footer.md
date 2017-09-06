@@ -1,1 +1,1 @@
-test
+If you face any problems please open an issue here. <https://github.com/regerohan/Composter/issues>
